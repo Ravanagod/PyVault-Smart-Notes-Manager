@@ -1,0 +1,2 @@
+My weIntern Journey started today.
+Learning Python File Handling
